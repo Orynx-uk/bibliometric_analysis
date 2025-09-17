@@ -1,0 +1,101 @@
+================================================================================
+BIBLIOMETRIC ANALYSIS SUMMARY
+================================================================================
+
+1. OVERALL PUBLICATION STATISTICS
+----------------------------------------
+Total number of studies analyzed: 76
+Studies on treatment outcomes: 18
+Studies on aneurysm detection: 30
+Studies on rupture risk prediction: 28
+
+2. TEMPORAL DISTRIBUTION
+----------------------------------------
+Publications by year:
+  2020: 14 publications
+  2021: 9 publications
+  2022: 12 publications
+  2023: 17 publications
+  2024: 15 publications
+
+3. COUNTRY-WISE DISTRIBUTION
+----------------------------------------
+Publications by country/region:
+  China: 35 (46.1%)
+  Not specified: 8 (10.5%)
+  Japan: 7 (9.2%)
+  International collaboration: 5 (6.6%)
+  Germany: 5 (6.6%)
+  USA: 4 (5.3%)
+  South Korea: 4 (5.3%)
+  Republic of Korea: 2 (2.6%)
+  Netherlands: 2 (2.6%)
+  France: 1 (1.3%)
+  Switzerland: 1 (1.3%)
+  United States: 1 (1.3%)
+  Slovenia: 1 (1.3%)
+
+4. RESEARCH FOCUS BY COUNTRY
+----------------------------------------
+
+Treatment Outcome Studies:
+  China: 7
+  Japan: 5
+  Not specified: 3
+  USA: 1
+  International collaboration: 1
+  Republic of Korea: 1
+
+Detection Studies:
+  China: 13
+  Germany: 3
+  South Korea: 3
+  International collaboration: 2
+  Japan: 2
+  Netherlands: 2
+  Not specified: 2
+  France: 1
+  Switzerland: 1
+  United States: 1
+
+Rupture Risk Prediction Studies:
+  China: 15
+  USA: 3
+  Not specified: 3
+  Germany: 2
+  International collaboration: 2
+  Slovenia: 1
+  South Korea: 1
+  Republic of Korea: 1
+
+================================================================================
+DETAILED METRICS
+================================================================================
+
+5. STUDY CHARACTERISTICS
+----------------------------------------
+
+Study Designs (Treatment Outcomes):
+  Retrospective: 13
+  Case-series: 1
+  Prospective: 1
+
+7. SAMPLE SIZE STATISTICS
+----------------------------------------
+
+Treatment Studies:
+  Mean sample size: 216
+  Median sample size: 101
+  Min: 9, Max: 1198
+
+Detection Studies:
+  Mean sample size: 757
+  Median sample size: 286
+  Min: 51, Max: 3190
+
+Rupture Risk Studies:
+  Mean sample size: 712
+  Median sample size: 596
+  Min: 39, Max: 1897
+
+================================================================================

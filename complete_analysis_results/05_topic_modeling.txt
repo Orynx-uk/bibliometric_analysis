@@ -1,0 +1,82 @@
+
+================================================================================
+COMPREHENSIVE TOPIC MODELING REPORT
+================================================================================
+
+============================================================
+LATENT DIRICHLET ALLOCATION (LDA) ANALYSIS
+============================================================
+
+Topic 1:
+  Keywords: predicting, using, rupture, aneurysm, neural, intracranial, aneurysms, models, risk, prediction
+  Top document: Prediction of aneurysm wall enhancement (AWE), an indicator of potential rupture risk, using morphol...
+
+Topic 2:
+  Keywords: intracranial, aneurysm, deep, rupture, learning, prediction, risk, using, aneurysms, learningbased
+  Top document: Prediction of intracranial aneurysm rupture risk using a deep learning model incorporating multi-omi...
+
+Topic 3:
+  Keywords: detection, cta, ias, aneurysm, images, angiography, cerebral, automated, segmentation, learning
+  Top document: Investigating distributed learning (federated learning and cyclical weight transfer) for automated l...
+
+Topic 4:
+  Keywords: machine, learning, intracranial, aneurysms, rupture, study, models, model, prediction, predict
+  Top document: Development and validation of machine learning prediction model based on computed tomography angiogr...
+
+Topic 5:
+  Keywords: aneurysms, using, deep, detection, cerebral, detecting, intracranial, learning, angiography, unruptured
+  Top document: Fully automated intracranial aneurysm detection and segmentation from digital subtraction angiograph...
+
+Model Perplexity: 83.80
+
+✓ LDA topic visualization saved as 'lda_topics.png'
+
+============================================================
+NON-NEGATIVE MATRIX FACTORIZATION (NMF) ANALYSIS
+============================================================
+
+Topic 1:
+  Keywords: validation, feature, detecting, detection, development, diagnosis, digital, dsa, embolization, endtoend
+  Top document: Stability assessment of intracranial aneurysms (IA) using machine learning models based on clinical ...
+
+Topic 2:
+  Keywords: validation, feature, detecting, detection, development, diagnosis, digital, dsa, embolization, endtoend
+  Top document: Stability assessment of intracranial aneurysms (IA) using machine learning models based on clinical ...
+
+Topic 3:
+  Keywords: validation, feature, detecting, detection, development, diagnosis, digital, dsa, embolization, endtoend
+  Top document: Stability assessment of intracranial aneurysms (IA) using machine learning models based on clinical ...
+
+Topic 4:
+  Keywords: validation, feature, detecting, detection, development, diagnosis, digital, dsa, embolization, endtoend
+  Top document: Stability assessment of intracranial aneurysms (IA) using machine learning models based on clinical ...
+
+Topic 5:
+  Keywords: validation, feature, detecting, detection, development, diagnosis, digital, dsa, embolization, endtoend
+  Top document: Stability assessment of intracranial aneurysms (IA) using machine learning models based on clinical ...
+
+============================================================
+TOPIC EVOLUTION ANALYSIS
+============================================================
+
+Topic Evolution by Year:
+  2020: aneurysms, intracranial, learning
+  2021: intracranial, deep, aneurysm
+  2022: intracranial, learning, prediction
+  2023: aneurysms, intracranial, using
+  2024: learning, aneurysm, intracranial
+
+✓ Topic evolution visualization saved as 'topic_evolution.png'
+
+============================================================
+TOPIC DISTRIBUTION HEATMAP
+============================================================
+✓ Topic distribution heatmap saved as 'topic_heatmap.png'
+
+✅ Topic modeling analysis complete!
+
+Generated files:
+  - topic_modeling_report.txt
+  - lda_visualization.html (interactive)
+  - topic_evolution.png
+  - topic_heatmap.png

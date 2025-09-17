@@ -1,0 +1,67 @@
+Generating comprehensive bibliometric analysis...
+================================================================================
+COMPREHENSIVE BIBLIOMETRIC ANALYSIS REPORT
+Advanced Analysis with Bibliometrix-like Features
+================================================================================
+
+1. BASIC STATISTICS
+----------------------------------------
+Total publications: 76
+Time span: 2020.0-2024.0
+Countries involved: 11
+Unique authors: 62
+
+2. AUTHOR METRICS
+----------------------------------------
+Top 5 Authors by H-index:
+  Yang: H-index=4, Papers=4, Citations=41
+  Liu: H-index=3, Papers=3, Citations=39
+  Timmins: H-index=3, Papers=3, Citations=29
+  Ou: H-index=2, Papers=2, Citations=15
+  Wei: H-index=2, Papers=2, Citations=18
+
+3. BRADFORD'S LAW ANALYSIS
+----------------------------------------
+Core sources (0): ...
+Relevant sources: 3
+Peripheral sources: 8
+
+4. LOTKA'S LAW ANALYSIS
+----------------------------------------
+Total authors: 62
+Single-paper authors: 52 (83.9%)
+
+5. NETWORK ANALYSIS
+----------------------------------------
+Collaboration Network:
+  Nodes: 10, Edges: 45
+  Network density: 1.000
+  Communities detected: 1
+
+6. CONCEPTUAL STRUCTURE
+----------------------------------------
+Number of thematic clusters: 3
+Explained variance: 9.6% (PC1), 7.0% (PC2)
+  Cluster 1 keywords: aneurysm, intelligence, artificial
+  Cluster 2 keywords: rupture, machine, learning
+  Cluster 3 keywords: detection, deep, aneurysms
+
+7. TEMPORAL TRENDS
+----------------------------------------
+Publications by year and category:
+  2020: Detection=10, Rupture Risk=3, Treatment=1
+  2021: Detection=6, Rupture Risk=2, Treatment=1
+  2022: Detection=2, Rupture Risk=7, Treatment=3
+  2023: Detection=5, Rupture Risk=8, Treatment=4
+  2024: Detection=4, Rupture Risk=6, Treatment=5
+
+================================================================================
+END OF REPORT
+================================================================================
+
+✅ Analysis complete! Generated files:
+  - comprehensive_bibliometric_report.txt
+  - bradfords_law.png
+  - lotkas_law.png
+  - conceptual_structure.png
+  - network_collaboration_countries.png

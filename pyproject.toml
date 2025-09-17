@@ -1,0 +1,24 @@
+[project]
+name = "biometric-analysis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "bibtexparser>=1.4.3",
+    "factor-analyzer>=0.5.1",
+    "matplotlib>=3.10.6",
+    "networkx>=3.4.2",
+    "numpy>=2.2.6",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.2",
+    "plotly>=6.3.0",
+    "pyldavis>=3.4.1",
+    "python-igraph>=0.11.9",
+    "python-louvain>=0.16",
+    "scikit-learn>=1.7.2",
+    "scipy<1.15",
+    "seaborn>=0.13.2",
+    "tabulate>=0.9.0",
+    "wordcloud>=1.9.4",
+]

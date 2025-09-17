@@ -1,0 +1,11 @@
+Creating visualizations...
+✓ Static visualization saved as 'bibliometric_analysis_overview.png'
+✓ Interactive world map saved as 'country_map.html'
+✓ Interactive dashboard saved as 'interactive_dashboard.html'
+
+✅ All visualizations created successfully!
+
+Files generated:
+1. bibliometric_analysis_overview.png - Static overview visualization
+2. country_map.html - Interactive world map
+3. interactive_dashboard.html - Interactive analysis dashboard
