@@ -1,0 +1,115 @@
+================================================================================
+TOPIC MODELING ANALYSIS
+================================================================================
+Analyzing 136 studies...
+Valid texts for analysis: 135
+
+1. Performing LDA Topic Modeling...
+
+Topic 1:
+detection, aneurysms, intracranial, deep, aneurysm
+
+Topic 2:
+rupture, using, models, ia, aneurysm
+
+Topic 3:
+artificial, intelligence, evaluation, ai, diagnosis
+
+Topic 4:
+model, radiomics, aneurysms, predict, risk
+
+Topic 5:
+network, neural, endovascular, aneurysm, human
+
+2. Creating topic visualizations...
+✓ Topic modeling visualization saved
+
+3. Generating detailed topic visualizations...
+✓ Topic evolution plot saved
+✓ Topic correlation matrix saved
+
+4. Generating topic modeling report...
+
+TOPIC MODELING ANALYSIS REPORT
+==============================
+
+Dataset: Literature search results (updated 21_11_24).xlsx
+Total Studies Analyzed: 136
+Valid Texts for Topic Modeling: 135
+Number of Topics: 5
+
+TOPIC DESCRIPTIONS
+==================
+
+
+Topic 1:
+Top 10 words: detection, aneurysms, intracranial, deep, aneurysm, learning, using, ia, dl, based
+Studies in topic: 70
+Percentage: 51.9%
+Most representative study: Impact of an AI software on the diagnostic performance and reading time for the detection of cerebra...
+
+Topic 2:
+Top 10 words: rupture, using, models, ia, aneurysm, learning, based, ml, machine, intracranial
+Studies in topic: 47
+Percentage: 34.8%
+Most representative study: Stability Assessment of Intracranial Aneurysms Using Machine Learning Based on Clinical and Morpholo...
+
+Topic 3:
+Top 10 words: artificial, intelligence, evaluation, ai, diagnosis, assisted, clinical, aneurysms, ia, algorithm
+Studies in topic: 3
+Percentage: 2.2%
+Most representative study: Evaluation of the clinical application value of artificial intelligence in diagnosing head and neck ...
+
+Topic 4:
+Top 10 words: model, radiomics, aneurysms, predict, risk, rupture, learning, ml, machine, ruptured
+Studies in topic: 7
+Percentage: 5.2%
+Most representative study: Classifying Ruptured Middle Cerebral Artery Aneurysms With a Machine Learning Based, Radiomics-Morph...
+
+Topic 5:
+Top 10 words: network, neural, endovascular, aneurysm, human, fusion, point, cloud, using, diagnosis
+Studies in topic: 8
+Percentage: 5.9%
+Most representative study: PMMNet: A Dual Branch Fusion Network of Point Cloud and Multi-View for Intracranial Aneurysm Classif...
+
+
+TOPIC DISTRIBUTION BY CATEGORY
+===============================
+
+Treatment:
+  Topic 1: 12 studies (46.2%)
+  Topic 2: 11 studies (42.3%)
+  Topic 5: 3 studies (11.5%)
+
+Detection:
+  Topic 1: 57 studies (85.1%)
+  Topic 2: 3 studies (4.5%)
+  Topic 3: 3 studies (4.5%)
+  Topic 5: 4 studies (6.0%)
+
+Rupture Risk:
+  Topic 1: 1 studies (2.4%)
+  Topic 2: 33 studies (78.6%)
+  Topic 4: 7 studies (16.7%)
+  Topic 5: 1 studies (2.4%)
+
+
+TEMPORAL TRENDS
+===============
+
+2020: Most dominant topic = Topic 1
+
+2021: Most dominant topic = Topic 1
+
+2022: Most dominant topic = Topic 2
+
+2023: Most dominant topic = Topic 1
+
+2024: Most dominant topic = Topic 1
+
+
+✓ Topic modeling report saved
+
+================================================================================
+TOPIC MODELING ANALYSIS COMPLETE
+================================================================================

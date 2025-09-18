@@ -1,0 +1,111 @@
+================================================================================
+BIBLIOMETRIC ANALYSIS SUMMARY
+================================================================================
+
+1. OVERALL PUBLICATION STATISTICS
+----------------------------------------
+Total number of studies analyzed: 136
+Studies on treatment outcomes: 26
+Studies on aneurysm detection: 68
+Studies on rupture risk prediction: 42
+
+2. TEMPORAL DISTRIBUTION
+----------------------------------------
+Publications by year:
+  2020: 17 publications
+  2021: 17 publications
+  2022: 18 publications
+  2023: 33 publications
+  2024: 32 publications
+
+3. COUNTRY-WISE DISTRIBUTION
+----------------------------------------
+Publications by country/region:
+  China: 61 (44.9%)
+  International collaboration: 17 (12.5%)
+  Japan: 12 (8.8%)
+  Germany: 8 (5.9%)
+  United States: 8 (5.9%)
+  South Korea: 6 (4.4%)
+  USA: 4 (2.9%)
+  France: 4 (2.9%)
+  Switzerland: 3 (2.2%)
+  Republic of Korea: 2 (1.5%)
+  Russia: 2 (1.5%)
+  Slovakia: 2 (1.5%)
+  Netherlands: 2 (1.5%)
+  Romania: 1 (0.7%)
+  Turkey: 1 (0.7%)
+  India: 1 (0.7%)
+  Not specified: 1 (0.7%)
+  Slovenia: 1 (0.7%)
+
+4. RESEARCH FOCUS BY COUNTRY
+----------------------------------------
+
+Treatment Outcome Studies:
+  China: 9
+  International collaboration: 5
+  Japan: 5
+  France: 1
+  Russia: 1
+  USA: 1
+  Republic of Korea: 1
+  Switzerland: 1
+  Romania: 1
+  United States: 1
+
+Detection Studies:
+  China: 26
+  Japan: 7
+  Germany: 6
+  International collaboration: 6
+  United States: 6
+  South Korea: 5
+  France: 2
+  Switzerland: 2
+  Slovakia: 2
+  Netherlands: 2
+
+Rupture Risk Prediction Studies:
+  China: 26
+  International collaboration: 6
+  USA: 3
+  Germany: 2
+  Slovenia: 1
+  United States: 1
+  France: 1
+  South Korea: 1
+  Republic of Korea: 1
+
+================================================================================
+DETAILED METRICS
+================================================================================
+
+5. STUDY CHARACTERISTICS
+----------------------------------------
+
+Study Designs (Treatment Outcomes):
+  Retrospective: 24
+  Case-series: 1
+  Prospective: 1
+
+7. SAMPLE SIZE STATISTICS
+----------------------------------------
+
+Treatment Studies:
+  Mean sample size: 229
+  Median sample size: 142
+  Min: 9, Max: 1198
+
+Detection Studies:
+  Mean sample size: 10069
+  Median sample size: 236
+  Min: 5, Max: 427362
+
+Rupture Risk Studies:
+  Mean sample size: 763
+  Median sample size: 586
+  Min: 37, Max: 2505
+
+================================================================================

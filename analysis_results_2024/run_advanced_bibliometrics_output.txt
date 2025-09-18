@@ -1,0 +1,51 @@
+================================================================================
+ADVANCED BIBLIOMETRIC ANALYSIS
+================================================================================
+
+Analyzing 136 studies...
+
+1. Generating Lotka's Law visualization...
+✓ Lotka's Law visualization saved
+
+2. Generating Bradford's Law visualization...
+✓ Bradford's Law visualization saved
+
+3. Generating collaboration network...
+✓ Collaboration network saved
+
+4. Generating conceptual structure map...
+✓ Conceptual structure map saved
+
+5. Generating advanced metrics summary...
+
+ADVANCED BIBLIOMETRIC METRICS SUMMARY
+=====================================
+
+1. AUTHOR PRODUCTIVITY (Lotka's Law)
+   - Total unique authors: 112
+   - Most productive author: Yang (4 papers)
+   - Authors with 1 paper: 95 (84.8%)
+
+2. COUNTRY DISTRIBUTION (Bradford's Law proxy)
+   - Core countries (top 33% of papers): 0
+   - Total countries: 16
+
+3. COLLABORATION METRICS
+   - Countries with international collaborations: 29
+   - Total collaboration links: 38
+   - Average collaborations per country: 2.62
+
+4. RESEARCH CLUSTERS
+   - Number of topic clusters identified: 4
+   - Dominant topics per cluster:
+     Cluster 1: aneurysm, intracranial, deep
+     Cluster 2: rupture, prediction, risk
+     Cluster 3: intelligence, artificial, aneurysm
+     Cluster 4: detection, aneurysms, angiography
+
+
+✓ Advanced metrics summary saved
+
+================================================================================
+ADVANCED BIBLIOMETRIC ANALYSIS COMPLETE
+================================================================================

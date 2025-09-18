@@ -14,7 +14,7 @@ plt.style.use('default')
 sns.set_palette("husl")
 
 # Read data
-file_path = "Literature search results (until 14_11_24).xlsx"
+file_path = "Literature search results (updated 21_11_24).xlsx"
 treatment_df = pd.read_excel(file_path, sheet_name='Treatment outcome')
 detection_df = pd.read_excel(file_path, sheet_name='Detect aneurysm')
 rupture_df = pd.read_excel(file_path, sheet_name='Predict rupture risk')
@@ -145,8 +145,8 @@ if sample_stats:
 
 plt.suptitle('Bibliometric Analysis: Brain Aneurysm AI Research', fontsize=14, fontweight='bold')
 plt.tight_layout()
-plt.savefig('bibliometric_analysis_overview.png', dpi=150, bbox_inches='tight')
-print("✓ Static visualization saved as 'bibliometric_analysis_overview.png'")
+plt.savefig('analysis_results_2024/bibliometric_analysis_overview.png', dpi=150, bbox_inches='tight')
+print("✓ Static visualization saved as 'analysis_results_2024/bibliometric_analysis_overview.png'")
 
 # Don't show the plot to avoid blocking
 plt.close()
@@ -181,8 +181,8 @@ fig_map.update_layout(
     height=500,
 )
 
-fig_map.write_html('country_map.html')
-print("✓ Interactive world map saved as 'country_map.html'")
+fig_map.write_html('analysis_results_2024/country_map.html')
+print("✓ Interactive world map saved as 'analysis_results_2024/country_map.html'")
 
 # ==========================================
 # 3. Create Simple Interactive Dashboard
@@ -236,8 +236,8 @@ fig_dashboard.update_layout(
     title_text="Interactive Bibliometric Analysis Dashboard",
 )
 
-fig_dashboard.write_html('interactive_dashboard.html')
-print("✓ Interactive dashboard saved as 'interactive_dashboard.html'")
+fig_dashboard.write_html('analysis_results_2024/interactive_dashboard.html')
+print("✓ Interactive dashboard saved as 'analysis_results_2024/interactive_dashboard.html'")
 
 print("\n✅ All visualizations created successfully!")
 print("\nFiles generated:")

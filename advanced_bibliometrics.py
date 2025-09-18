@@ -26,7 +26,7 @@ warnings.filterwarnings('ignore')
 class AdvancedBibliometrics:
     """Advanced bibliometric analysis class with methods comparable to Bibliometrix"""
 
-    def __init__(self, file_path: str):
+    def __init__(self, file_path: str = "Literature search results (updated 21_11_24).xlsx"):
         """Initialize with Excel file containing bibliographic data"""
         self.file_path = file_path
         self.load_data()
