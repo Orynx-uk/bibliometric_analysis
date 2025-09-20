@@ -4,9 +4,9 @@ BIBLIOMETRIC ANALYSIS SUMMARY
 
 1. OVERALL PUBLICATION STATISTICS
 ----------------------------------------
-Total number of studies analyzed: 136
+Total number of studies analyzed: 135
 Studies on treatment outcomes: 26
-Studies on aneurysm detection: 68
+Studies on aneurysm detection: 67
 Studies on rupture risk prediction: 42
 
 2. TEMPORAL DISTRIBUTION

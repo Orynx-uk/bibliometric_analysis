@@ -1,6 +1,6 @@
 """
 Comprehensive Bibliometric Analysis for Brain Aneurysm AI Research (2020-2024)
-Updated data: 136 studies from Literature search results (updated 21_11_24).xlsx
+Updated data: 135 studies from Literature search results (updated 21_11_24).xlsx
 """
 
 import pandas as pd
@@ -207,7 +207,7 @@ class BibliometricAnalysis2024:
 
         fig.update_layout(
             title={
-                'text': 'Global Distribution of Brain Aneurysm AI Research (2020-2024)<br><sub>136 Studies from Updated Dataset (21/11/24)</sub>',
+                'text': 'Global Distribution of Brain Aneurysm AI Research (2020-2024)<br><sub>135 Studies from Updated Dataset (21/11/24)</sub>',
                 'x': 0.5,
                 'xanchor': 'center',
                 'font': {'size': 20}
@@ -550,7 +550,7 @@ attention across detection, treatment outcome, and rupture risk prediction appli
 
 ---
 
-*Analysis performed using updated dataset (21/11/24) containing 136 studies*
+*Analysis performed using updated dataset (21/11/24) containing 135 studies*
 """
 
         # Save report
@@ -565,7 +565,7 @@ attention across detection, treatment outcome, and rupture risk prediction appli
 if __name__ == "__main__":
     print("="*80)
     print("BIBLIOMETRIC ANALYSIS - BRAIN ANEURYSM AI RESEARCH")
-    print("Updated Dataset (21/11/24) - 136 Studies")
+    print("Updated Dataset (21/11/24) - 135 Studies")
     print("="*80)
 
     # Initialize analysis

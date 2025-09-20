@@ -41,7 +41,7 @@
 ---
 
 ## Key Findings:
-- **Total Studies**: 136
+- **Total Studies**: 135
 - **Time Period**: 2020-2024
 - **Leading Country**: China (61 studies, 44.9%)
 - **Categories**: Detection (68), Rupture Risk (42), Treatment (26)

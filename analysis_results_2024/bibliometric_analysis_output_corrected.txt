@@ -1,0 +1,12 @@
+============================================================
+BIBLIOMETRIC ANALYSIS - CORRECTED
+============================================================
+Total number of studies analyzed: 135
+Studies on treatment outcomes: 26
+Studies on aneurysm detection: 67
+Studies on rupture risk prediction: 42
+
+Category Distribution:
+  Detect aneurysm: 67 (49.6%)
+  Predict rupture risk: 42 (31.1%)
+  Treatment outcome: 26 (19.3%)

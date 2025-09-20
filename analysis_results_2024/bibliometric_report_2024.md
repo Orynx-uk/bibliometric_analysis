@@ -5,10 +5,10 @@
 
 ## Executive Summary
 
-This bibliometric analysis examines **136 studies** on AI applications in brain aneurysm research, covering three main areas:
-- **Treatment Outcome**: 26 studies (19.1%)
-- **Detection**: 68 studies (50.0%)
-- **Rupture Risk Prediction**: 42 studies (30.9%)
+This bibliometric analysis examines **135 studies** on AI applications in brain aneurysm research, covering three main areas:
+- **Treatment Outcome**: 26 studies (19.3%)
+- **Detection**: 67 studies (49.6%)
+- **Rupture Risk Prediction**: 42 studies (31.1%)
 
 ---
 
@@ -46,9 +46,9 @@ This bibliometric analysis examines **136 studies** on AI applications in brain 
 
 ### 3. Research Focus Areas
 
-- **Detection**: 68 studies (50.0%)
-- **Rupture Risk Prediction**: 42 studies (30.9%)
-- **Treatment Outcome**: 26 studies (19.1%)
+- **Detection**: 67 studies (49.6%)
+- **Rupture Risk Prediction**: 42 studies (31.1%)
+- **Treatment Outcome**: 26 studies (19.3%)
 
 
 ### 4. Leading Research Centers
@@ -90,4 +90,4 @@ attention across detection, treatment outcome, and rupture risk prediction appli
 
 ---
 
-*Analysis performed using updated dataset (21/11/24) containing 136 studies*
+*Analysis performed using updated dataset (21/11/24) containing 135 studies*

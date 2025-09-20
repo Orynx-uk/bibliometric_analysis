@@ -1,7 +1,7 @@
 ================================================================================
 TOPIC MODELING ANALYSIS
 ================================================================================
-Analyzing 136 studies...
+Analyzing 135 studies...
 Valid texts for analysis: 135
 
 1. Performing LDA Topic Modeling...
@@ -34,7 +34,7 @@ TOPIC MODELING ANALYSIS REPORT
 ==============================
 
 Dataset: Literature search results (updated 21_11_24).xlsx
-Total Studies Analyzed: 136
+Total Studies Analyzed: 135
 Valid Texts for Topic Modeling: 135
 Number of Topics: 5
 
